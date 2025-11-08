@@ -1,0 +1,23 @@
+# Test binary
+*.test
+
+# Coverage
+*.out
+coverage.html
+
+# Build artifacts
+*.so
+*.dylib
+*.dll
+*.exe
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
